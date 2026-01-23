@@ -34,23 +34,29 @@ const experiences = [
   },
   {
     id: 2,
+    title: "Bachelor of Science in Computer Science",
+    company: "Mariano Marcos State University - College of Computer and Information Sciences",
+    period: "July 2024",
+    description: "Graduated with a Bachelor of Science in Computer Science, with hands-on experience in software development, web technologies, and academic projects including a full-stack web application thesis (Stallion Notes)."
+  },
+  {
+    id: 3,
     title: "Collections Specialist 1",
     company: "SP Madrid & Associates Law Firm (PITX)",
     period: "September 2024 - March 2025",
     description: "Managed and processed collections while working with financial data. Experienced in using Excel and Google Sheets for data organization, reporting, and tracking payments. Developed an interest in data analysis by working with daily reports and improving work processes."
   },
   {
-    id: 3,
+    id: 4,
     title: "Computer Programmer",
     company: "Provincial Government of Ilocos Norte – DOST Sustainable Smart City Project (SSCP)",
     period: "May 2025 - December 2025",
-    // description: "Developed client websites and landing pages. Gained experience in React, Node.js, and modern web development practices."
     bullets: [
       "Contributed to the DOST Sustainable Smart City Project (SSCP) in partnership with MMSU-CCIS.",
-      "Developed and maintained web applications using PHP, Laravel, Vue.js, and Pinia with RESTful APIs and MySQL.",
-      "Utilized Docker for deployments and integrated Power BI dashboards to support data-driven decision-making."
+      "Handled backend development and public data processing for the INvest Office website, including the development of a CMS for data input by multiple government agencies, data cleaning and preparation, and integration with Power BI dashboards for government reporting and visualization."
     ]
   }
+
 ];
 
 const skills = [
@@ -631,7 +637,7 @@ function App() {
       <footer className="bg-gray-900 dark:bg-black text-white py-8 px-4 transition-colors duration-300">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-gray-400 dark:text-gray-500">
-            © 2026 Emmanuel R. Adonay, II.
+            © 2026 Emmanuel Adonay II. All rights reserved.
           </p>
         </div>
       </footer>
