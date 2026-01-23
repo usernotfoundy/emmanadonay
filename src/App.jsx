@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Github, Linkedin, Mail, ExternalLink, Code, Briefcase, User, MessageSquare, Moon, Sun, Palette } from 'lucide-react';
+import invest_thumbnail from './assets/INvest_thumbnail2.jpg';
 
 // Data
 const projects = [
@@ -16,7 +17,7 @@ const projects = [
     id: 2,
     title: "INvest Website",
     description: "Official INvest Office website of the Provincial Government of Ilocos Norte to promote investments and provide information to potential investors.",
-    image: "https://invest.ilocosnorte.gov.ph/build/assets/in-logo-BAxm9ZWq.webp",
+    image: invest_thumbnail,
     tech: ["PHP", "Laravel", "MySQL", "Pinia.js", "Vue.js", "Tailwind CSS"],
     // github: "https://github.com",
     live: "https://invest.ilocosnorte.gov.ph/"
@@ -414,12 +415,14 @@ function App() {
             Full Stack Developer | React & Laravel | Web Apps | APIs | Docker
           </p>
           <div className="flex justify-center gap-4 animate-fade-in-up animation-delay-400">
-            <button
-              onClick={() => scrollToSection('projects')}
-              className={`${theme.bg} text-white px-8 py-3 rounded-lg transition-all duration-300 font-semibold transform hover:scale-105 hover:shadow-xl`}
+            <a
+              href="/ADONAY_EMMANUEL_RESUME.pdf"
+              download
+              className={`${theme.bg} text-white px-8 py-3 rounded-lg transition-all duration-300 font-semibold transform hover:scale-105 hover:shadow-xl inline-block`}
             >
-              View My Work
-            </button>
+              Download Resume
+            </a>
+
             <button
               onClick={() => scrollToSection('contact')}
               className={`border-2 ${theme.border} px-8 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800/30 transition-all duration-300 font-semibold transform hover:scale-105`}
