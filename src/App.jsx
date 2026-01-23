@@ -9,7 +9,7 @@ const projects = [
     title: "Stallion Notes",
     description: "Thesis project: A web application that enables MMSU students to buy and sell second-hand books through photo-based listings and a social-media-style feed.",
     image: "https://www.mmsu.edu.ph/images/mmsu.png",
-    tech: ["Python", "Django REST Framework", "MySQL", "React", "Tailwind CSS"],
+    tech: ["Python", "Django REST Framework", "MySQL", "React", "Tailwind CSS", "Material UI"],
     github: "https://github.com/usernotfoundy/Stallion-Notes--BE",
     // live: "https://invest.ilocosnorte.gov.ph/"
   },
@@ -18,7 +18,7 @@ const projects = [
     title: "INvest Website",
     description: "Official INvest Office website of the Provincial Government of Ilocos Norte to promote investments and provide information to potential investors.",
     image: invest_thumbnail,
-    tech: ["PHP", "Laravel", "MySQL", "Pinia.js", "Vue.js", "Tailwind CSS"],
+    tech: ["PHP", "Laravel", "MySQL", "Pinia.js", "Vue.js", "Tailwind CSS", "Power BI", "Docker", "Debian Linux"],
     // github: "https://github.com",
     live: "https://invest.ilocosnorte.gov.ph/"
   },
